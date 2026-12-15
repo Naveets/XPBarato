@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T00:28:03.453Z",
+  "atualizadoEm": "2026-12-15T06:03:16.253Z",
   "fonte": "robo",
   "fontes": [
     "steam",
@@ -45,8 +45,8 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 103.42,
-          "precoOriginal": 344.67,
+          "preco": 103.87,
+          "precoOriginal": 346.18,
           "desconto": 70,
           "url": "https://itad.link/018d9386-46b0-70e5-9b53-b1ca01518040/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -78,7 +78,7 @@
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-2997-7131-b8b9-7c8af4825fa8"
     },
     "elden-ring": {
@@ -92,15 +92,6 @@
       ],
       "ofertas": [
         {
-          "loja": "nuuvem",
-          "lojaNome": "Nuuvem",
-          "preco": 247.05,
-          "precoOriginal": 274.5,
-          "desconto": 10,
-          "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b523c3e1/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
           "loja": "steam",
           "preco": 274.5,
           "precoOriginal": 274.5,
@@ -109,10 +100,19 @@
           "fonte": "steam"
         },
         {
+          "loja": "nuuvem",
+          "lojaNome": "Nuuvem",
+          "preco": 274.5,
+          "precoOriginal": 274.5,
+          "desconto": 0,
+          "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b523c3e1/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
           "loja": "fanatical",
           "lojaNome": "Fanatical",
-          "preco": 309.56,
-          "precoOriginal": 344.67,
+          "preco": 310.93,
+          "precoOriginal": 346.18,
           "desconto": 10,
           "url": "https://itad.link/018d9386-5634-71ca-ac17-8fff42a100db/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -120,8 +120,8 @@
         {
           "loja": "gamesplanet",
           "lojaNome": "GamesPlanet US",
-          "preco": 310.19,
-          "precoOriginal": 344.67,
+          "preco": 311.56,
+          "precoOriginal": 346.18,
           "desconto": 10,
           "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b15ae209/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -129,8 +129,8 @@
         {
           "loja": "wingamestore",
           "lojaNome": "WinGameStore",
-          "preco": 333.17,
-          "precoOriginal": 344.67,
+          "preco": 334.64,
+          "precoOriginal": 346.18,
           "desconto": 3,
           "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b4787aba/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -138,8 +138,8 @@
         {
           "loja": "playerland",
           "lojaNome": "PlayerLand",
-          "preco": 333.17,
-          "precoOriginal": 344.67,
+          "preco": 334.64,
+          "precoOriginal": 346.18,
           "desconto": 3,
           "url": "https://itad.link/019c7021-d0f3-734f-9b35-758bd24ef51f/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -147,8 +147,8 @@
         {
           "loja": "gamersgate",
           "lojaNome": "GamersGate",
-          "preco": 344.18,
-          "precoOriginal": 344.18,
+          "preco": 345.87,
+          "precoOriginal": 345.87,
           "desconto": 0,
           "url": "https://itad.link/018d9386-5633-7086-a2fa-f903c8435035/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -156,8 +156,8 @@
         {
           "loja": "indiegala",
           "lojaNome": "IndieGala Store",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/018d9584-852e-73e4-ade2-d9dc4742aea0/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -165,8 +165,8 @@
         {
           "loja": "planetplay",
           "lojaNome": "PlanetPlay",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/019852bb-43a9-73e4-96e3-bbf00cd11913/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -174,14 +174,14 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b31c664f/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-590c-728b-ac35-38bcff85f086"
     },
     "hogwarts-legacy": {
@@ -225,8 +225,8 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 34.47,
-          "precoOriginal": 344.67,
+          "preco": 34.62,
+          "precoOriginal": 346.18,
           "desconto": 90,
           "url": "https://itad.link/018d9386-759a-73d4-80de-6b9459fe98b8/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -278,8 +278,8 @@
         {
           "loja": "fanatical",
           "lojaNome": "Fanatical",
-          "preco": 296.4,
-          "precoOriginal": 344.67,
+          "preco": 297.71,
+          "precoOriginal": 346.18,
           "desconto": 14,
           "url": "https://itad.link/018d9386-759a-73d4-80de-6b94540f4f35/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -296,8 +296,8 @@
         {
           "loja": "gamesplanet",
           "lojaNome": "GamesPlanet US",
-          "preco": 310.19,
-          "precoOriginal": 344.67,
+          "preco": 311.56,
+          "precoOriginal": 346.18,
           "desconto": 10,
           "url": "https://itad.link/018d9386-759a-73d4-80de-6b94595bd7ff/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -305,8 +305,8 @@
         {
           "loja": "playerland",
           "lojaNome": "PlayerLand",
-          "preco": 324.56,
-          "precoOriginal": 344.67,
+          "preco": 325.99,
+          "precoOriginal": 346.18,
           "desconto": 6,
           "url": "https://itad.link/01a0f8f9-c6c0-72ae-8ae8-7b663475b5f5/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -323,8 +323,8 @@
         {
           "loja": "zapagames",
           "lojaNome": "Zapagames",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/01a08df7-c71b-72c6-98df-062f8bd69546/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -332,8 +332,8 @@
         {
           "loja": "indiegala",
           "lojaNome": "IndieGala Store",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/018d9587-898f-718b-81d0-16845a2d6ee6/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -341,14 +341,14 @@
         {
           "loja": "planetplay",
           "lojaNome": "PlanetPlay",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/019f13d5-1257-71bf-b78f-86bc2340527e/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-6144-7057-ad1c-0e99a3a71797"
     },
     "red-dead-redemption-2": {
@@ -362,15 +362,6 @@
       ],
       "ofertas": [
         {
-          "loja": "gmg",
-          "lojaNome": "GreenManGaming",
-          "preco": 65.23,
-          "precoOriginal": 299.9,
-          "desconto": 78,
-          "url": "https://itad.link/018d9386-b703-7302-9857-11d2d1d13c48/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
           "loja": "epic",
           "lojaNome": "Epic Game Store",
           "preco": 74.75,
@@ -382,8 +373,8 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 86.18,
-          "precoOriginal": 344.67,
+          "preco": 86.56,
+          "precoOriginal": 346.18,
           "desconto": 75,
           "url": "https://itad.link/018d9386-b703-7302-9857-11d2d4eeeda9/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -397,16 +388,25 @@
           "fonte": "steam"
         },
         {
+          "loja": "gmg",
+          "lojaNome": "GreenManGaming",
+          "preco": 299.9,
+          "precoOriginal": 299.9,
+          "desconto": 0,
+          "url": "https://itad.link/018d9386-b703-7302-9857-11d2d1d13c48/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
           "loja": "gamesplanet",
           "lojaNome": "GamesPlanet US",
-          "preco": 327.43,
-          "precoOriginal": 344.67,
+          "preco": 328.87,
+          "precoOriginal": 346.18,
           "desconto": 5,
           "url": "https://itad.link/018d9386-b703-7302-9857-11d2dc57881b/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-3a3b-7210-bd2d-0d1dfb1d84c0"
     },
     "god-of-war-ragnarok": {
@@ -485,8 +485,8 @@
         {
           "loja": "gamesplanet",
           "lojaNome": "GamesPlanet UK",
-          "preco": 334.07,
-          "precoOriginal": 371.19,
+          "preco": 333.42,
+          "precoOriginal": 370.48,
           "desconto": 10,
           "url": "https://itad.link/018fcdca-7dfb-7351-a91f-b6f8dd099591/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -503,8 +503,8 @@
         {
           "loja": "fanatical",
           "lojaNome": "Fanatical",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/01920ad1-5b5e-714e-89db-573610f1285e/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -512,8 +512,8 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/01900dc2-1136-7263-8e89-4e57075918b8/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -521,14 +521,14 @@
         {
           "loja": "indiegala",
           "lojaNome": "IndieGala Store",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/01920bcf-6b5d-714a-8566-c4378dce0855/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-6bca-706d-9e69-8316170c379b"
     },
     "forza-horizon-5": {
@@ -571,7 +571,7 @@
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-51cf-71a2-8359-bde443177de4"
     },
     "zelda-tears-of-the-kingdom": {
@@ -620,7 +620,7 @@
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d9584-24d6-7010-b82b-df1f0b154cc7"
     },
     "hades-ii": {
@@ -661,7 +661,7 @@
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-6ee3-738a-b578-ddd7e9a0d24d"
     },
     "stardew-valley": {
@@ -702,7 +702,7 @@
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937e-f835-710c-b95b-928e277b187e"
     },
     "ea-sports-fc-26": {
@@ -751,12 +751,12 @@
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019813f7-6d79-70fa-aae9-bae99fd48dd1"
     },
     "monster-hunter-wilds": {
       "nomeSteam": "Monster Hunter Wilds",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
       "lancamento": "27/fev./2025",
       "descricaoSteam": "A força desenfreada da natureza corre selvagem e incansável, com ambientes se transformando drasticamente de um instante para o próximo. Essa é uma história de monstros e humanos, e suas lutas para viver em harmonia em um mundo de dualidade.",
       "generos": [
@@ -785,8 +785,8 @@
         {
           "loja": "fanatical",
           "lojaNome": "Fanatical",
-          "preco": 150.47,
-          "precoOriginal": 229.76,
+          "preco": 151.13,
+          "precoOriginal": 230.77,
           "desconto": 35,
           "url": "https://itad.link/01954afb-24fe-720c-8dd8-62fcfe8bf504/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -794,8 +794,8 @@
         {
           "loja": "gamesplanet",
           "lojaNome": "GamesPlanet US",
-          "preco": 156.68,
-          "precoOriginal": 229.76,
+          "preco": 157.37,
+          "precoOriginal": 230.77,
           "desconto": 32,
           "url": "https://itad.link/01922d13-cb17-7123-9109-a839d2804635/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -830,8 +830,8 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 172.3,
-          "precoOriginal": 229.76,
+          "preco": 173.06,
+          "precoOriginal": 230.77,
           "desconto": 25,
           "url": "https://itad.link/01927c55-3cb5-71b8-990e-eaf863e79942/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -839,8 +839,8 @@
         {
           "loja": "wingamestore",
           "lojaNome": "WinGameStore",
-          "preco": 208.5,
-          "precoOriginal": 229.76,
+          "preco": 209.42,
+          "precoOriginal": 230.77,
           "desconto": 9,
           "url": "https://itad.link/01944c6c-8501-7207-88d5-79cfb2f199d1/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -848,8 +848,8 @@
         {
           "loja": "zapagames",
           "lojaNome": "Zapagames",
-          "preco": 229.76,
-          "precoOriginal": 229.76,
+          "preco": 230.77,
+          "precoOriginal": 230.77,
           "desconto": 0,
           "url": "https://itad.link/01a08df7-d35b-732f-926f-e7cec67bd9d3/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -857,8 +857,8 @@
         {
           "loja": "indiegala",
           "lojaNome": "IndieGala Store",
-          "preco": 229.76,
-          "precoOriginal": 229.76,
+          "preco": 230.77,
+          "precoOriginal": 230.77,
           "desconto": 0,
           "url": "https://itad.link/01929a91-cba4-73f1-a045-6264e8b31456/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -866,8 +866,8 @@
         {
           "loja": "planetplay",
           "lojaNome": "PlanetPlay",
-          "preco": 229.76,
-          "precoOriginal": 229.76,
+          "preco": 230.77,
+          "precoOriginal": 230.77,
           "desconto": 0,
           "url": "https://itad.link/019852bb-dd35-7382-84ae-fb89fa317806/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -875,14 +875,14 @@
         {
           "loja": "gamer-thor",
           "lojaNome": "Gamer Thor",
-          "preco": 229.76,
-          "precoOriginal": 229.76,
+          "preco": 230.77,
+          "precoOriginal": 230.77,
           "desconto": 0,
           "url": "https://itad.link/01a26582-e5e8-711c-abe0-69d4f86f88a7/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-7a06-7082-ae40-6a37d855cb32"
     },
     "persona-5-royal": {
@@ -923,8 +923,8 @@
         {
           "loja": "fanatical",
           "lojaNome": "Fanatical",
-          "preco": 309.56,
-          "precoOriginal": 344.67,
+          "preco": 310.93,
+          "precoOriginal": 346.18,
           "desconto": 10,
           "url": "https://itad.link/018f5344-0134-715d-a56a-6e121eba3a6a/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -932,8 +932,8 @@
         {
           "loja": "gamesplanet",
           "lojaNome": "GamesPlanet US",
-          "preco": 310.19,
-          "precoOriginal": 344.67,
+          "preco": 311.56,
+          "precoOriginal": 346.18,
           "desconto": 10,
           "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea609b3254/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -941,8 +941,8 @@
         {
           "loja": "wingamestore",
           "lojaNome": "WinGameStore",
-          "preco": 315.94,
-          "precoOriginal": 344.67,
+          "preco": 317.33,
+          "precoOriginal": 346.18,
           "desconto": 8,
           "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea61aae399/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -950,8 +950,8 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea5f1795f6/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -959,14 +959,14 @@
         {
           "loja": "planetplay",
           "lojaNome": "PlanetPlay",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/0198e50e-42d0-703d-8e96-3b70f246ac2d/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-4adb-73a6-a9e5-94ff62f6265b"
     },
     "hollow-knight-silksong": {
@@ -980,14 +980,6 @@
         "Indie"
       ],
       "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 44.99,
-          "precoOriginal": 59.99,
-          "desconto": 25,
-          "url": "https://store.steampowered.com/app/1030300/",
-          "fonte": "steam"
-        },
         {
           "loja": "gmg",
           "lojaNome": "GreenManGaming",
@@ -1005,6 +997,14 @@
           "desconto": 25,
           "url": "https://itad.link/018d9386-75a1-73f0-9fff-3ed65b81eb80/?app=a2bv1b",
           "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "steam",
+          "preco": 59.99,
+          "precoOriginal": 59.99,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/1030300/",
+          "fonte": "steam"
         },
         {
           "loja": "xbox",
@@ -1027,14 +1027,14 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 86.12,
-          "precoOriginal": 114.85,
+          "preco": 86.5,
+          "precoOriginal": 115.36,
           "desconto": 25,
           "url": "https://itad.link/018d9386-75a1-73f0-9fff-3ed65bacaf15/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-1e67-708d-989d-b38bde2520fb"
     },
     "grand-theft-auto-v": {
@@ -1048,15 +1048,6 @@
         "Corrida"
       ],
       "ofertas": [
-        {
-          "loja": "gmg",
-          "lojaNome": "GreenManGaming",
-          "preco": 65.21,
-          "precoOriginal": 149.9,
-          "desconto": 56,
-          "url": "https://itad.link/0195ce09-5328-70a1-849b-a5f0d56f7f82/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
         {
           "loja": "steam",
           "preco": 74.95,
@@ -1102,10 +1093,19 @@
           "fonte": "isthereanydeal"
         },
         {
+          "loja": "gmg",
+          "lojaNome": "GreenManGaming",
+          "preco": 149.9,
+          "precoOriginal": 149.9,
+          "desconto": 0,
+          "url": "https://itad.link/0195ce09-5328-70a1-849b-a5f0d56f7f82/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
           "loja": "gamesplanet",
           "lojaNome": "GamesPlanet US",
-          "preco": 155.01,
-          "precoOriginal": 172.3,
+          "preco": 155.69,
+          "precoOriginal": 173.06,
           "desconto": 10,
           "url": "https://itad.link/018d9386-6e3b-73a3-b41e-eba319a2b155/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -1113,14 +1113,14 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 172.3,
-          "precoOriginal": 172.3,
+          "preco": 173.06,
+          "precoOriginal": 173.06,
           "desconto": 0,
           "url": "https://itad.link/019669d7-bb00-713c-b319-5ae06253dc54/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019548b5-653e-7101-ae11-8f0bfbd15ee6"
     }
   },
@@ -1139,7 +1139,7 @@
       "origem": [
         "mais-vendidos"
       ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
+      "vistoEm": "2026-12-15T06:03:16.253Z",
       "ofertas": [
         {
           "loja": "steam",
@@ -1150,81 +1150,8 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019dcf06-ea0b-72d0-9925-2162f6f66dad"
-    },
-    "steam-361420": {
-      "appId": 361420,
-      "nome": "ASTRONEER",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-      "lancamento": "5/fev./2019",
-      "descricaoSteam": "Interaja de modo inédito e tátil com mundos novos e estranhos, moldando o próprio ambiente como se fosse argila nas suas mãos. Construa sua base, aprenda a gerenciar recursos, automatize suas linhas de produção e muito mais, tudo isso enquanto desvenda os mistérios do universo, sozinho ou com amigos",
-      "generos": [
-        "Aventura",
-        "Indie"
-      ],
-      "origem": [
-        "mais-vendidos",
-        "promocao"
-      ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 8.89,
-          "precoOriginal": 88.99,
-          "desconto": 90,
-          "url": "https://store.steampowered.com/app/361420/",
-          "fonte": "steam"
-        },
-        {
-          "loja": "xbox",
-          "lojaNome": "Microsoft Store",
-          "preco": 87.45,
-          "precoOriginal": 87.45,
-          "desconto": 0,
-          "url": "https://itad.link/018d9386-2a8e-724b-b6ae-e240653dd304/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
-          "loja": "nuuvem",
-          "lojaNome": "Nuuvem",
-          "preco": 88.99,
-          "precoOriginal": 88.99,
-          "desconto": 0,
-          "url": "https://itad.link/01919a38-1fc0-7045-b41f-b80f3200165e/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
-          "loja": "gamesplanet",
-          "lojaNome": "GamesPlanet US",
-          "preco": 155.07,
-          "precoOriginal": 172.3,
-          "desconto": 10,
-          "url": "https://itad.link/01934ac5-2fa5-73cb-9f11-c9579a3babd2/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
-          "loja": "fanatical",
-          "lojaNome": "Fanatical",
-          "preco": 164.55,
-          "precoOriginal": 172.3,
-          "desconto": 5,
-          "url": "https://itad.link/01944fff-3b56-7359-b661-1c32f2b17582/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
-          "loja": "humble",
-          "lojaNome": "Humble Store",
-          "preco": 172.3,
-          "precoOriginal": 172.3,
-          "desconto": 0,
-          "url": "https://itad.link/018d9386-2a8e-724b-b6ae-e24063d40ce7/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "018d937e-f969-72ed-a245-152daff6edb7"
     },
     "steam-3764200": {
       "appId": 3764200,
@@ -1240,7 +1167,7 @@
         "mais-vendidos",
         "promocao"
       ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
+      "vistoEm": "2026-12-15T06:03:16.253Z",
       "ofertas": [
         {
           "loja": "nuuvem",
@@ -1271,8 +1198,8 @@
         {
           "loja": "fanatical",
           "lojaNome": "Fanatical",
-          "preco": 201.03,
-          "precoOriginal": 402.12,
+          "preco": 201.92,
+          "precoOriginal": 403.89,
           "desconto": 50,
           "url": "https://itad.link/019c9d81-6f64-7091-8128-93ed30850cc1/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -1280,8 +1207,8 @@
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 229.18,
-          "precoOriginal": 402.12,
+          "preco": 230.19,
+          "precoOriginal": 403.89,
           "desconto": 43,
           "url": "https://itad.link/019a366b-a64e-72bd-b98a-8f5ec103728f/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -1316,8 +1243,8 @@
         {
           "loja": "wingamestore",
           "lojaNome": "WinGameStore",
-          "preco": 373.39,
-          "precoOriginal": 402.12,
+          "preco": 375.04,
+          "precoOriginal": 403.89,
           "desconto": 7,
           "url": "https://itad.link/019a3648-0c18-70f5-ac30-5a3bdf2b0f70/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -1325,8 +1252,8 @@
         {
           "loja": "zapagames",
           "lojaNome": "Zapagames",
-          "preco": 402.12,
-          "precoOriginal": 402.12,
+          "preco": 403.89,
+          "precoOriginal": 403.89,
           "desconto": 0,
           "url": "https://itad.link/01a08df7-dfb0-714f-839b-476f1bda2f79/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -1334,8 +1261,8 @@
         {
           "loja": "indiegala",
           "lojaNome": "IndieGala Store",
-          "preco": 402.12,
-          "precoOriginal": 402.12,
+          "preco": 403.89,
+          "precoOriginal": 403.89,
           "desconto": 0,
           "url": "https://itad.link/019a7703-88b0-71b5-b25d-409a4e7b4344/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -1343,8 +1270,8 @@
         {
           "loja": "gamer-thor",
           "lojaNome": "Gamer Thor",
-          "preco": 402.12,
-          "precoOriginal": 402.12,
+          "preco": 403.89,
+          "precoOriginal": 403.89,
           "desconto": 0,
           "url": "https://itad.link/01a26582-ed16-708d-977f-3a9314846523/?app=a2bv1b",
           "fonte": "isthereanydeal"
@@ -1352,14 +1279,14 @@
         {
           "loja": "planetplay",
           "lojaNome": "PlanetPlay",
-          "preco": 402.12,
-          "precoOriginal": 402.12,
+          "preco": 403.89,
+          "precoOriginal": 403.89,
           "desconto": 0,
           "url": "https://itad.link/019a389a-0d05-7140-9045-dbb5ebe5151e/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01974812-da2a-7344-86a1-3fe329430a3a"
     },
     "steam-2208920": {
@@ -1377,8 +1304,17 @@
         "mais-vendidos",
         "promocao"
       ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
+      "vistoEm": "2026-12-15T06:03:16.253Z",
       "ofertas": [
+        {
+          "loja": "gmg",
+          "lojaNome": "GreenManGaming",
+          "preco": 19.6,
+          "precoOriginal": 199.99,
+          "desconto": 90,
+          "url": "https://itad.link/018d9386-299a-73da-ab1d-86b65ed80b91/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
         {
           "loja": "steam",
           "preco": 19.99,
@@ -1406,15 +1342,6 @@
           "fonte": "isthereanydeal"
         },
         {
-          "loja": "gamesplanet",
-          "lojaNome": "GamesPlanet US",
-          "preco": 32.4,
-          "precoOriginal": 344.67,
-          "desconto": 91,
-          "url": "https://itad.link/018d9386-299a-73da-ab1d-86b6635bae73/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
           "loja": "ubisoft",
           "lojaNome": "Ubisoft Store",
           "preco": 199.99,
@@ -1433,26 +1360,99 @@
           "fonte": "isthereanydeal"
         },
         {
-          "loja": "gmg",
-          "lojaNome": "GreenManGaming",
-          "preco": 199.99,
-          "precoOriginal": 199.99,
-          "desconto": 0,
-          "url": "https://itad.link/018d9386-299a-73da-ab1d-86b65ed80b91/?app=a2bv1b",
+          "loja": "gamesplanet",
+          "lojaNome": "GamesPlanet US",
+          "preco": 311.56,
+          "precoOriginal": 346.18,
+          "desconto": 10,
+          "url": "https://itad.link/018d9386-299a-73da-ab1d-86b6635bae73/?app=a2bv1b",
           "fonte": "isthereanydeal"
         },
         {
           "loja": "humble",
           "lojaNome": "Humble Store",
-          "preco": 344.67,
-          "precoOriginal": 344.67,
+          "preco": 346.18,
+          "precoOriginal": 346.18,
           "desconto": 0,
           "url": "https://itad.link/018d9386-299a-73da-ab1d-86b663ebf634/?app=a2bv1b",
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-4227-700c-9dbe-1190755ac02c"
+    },
+    "steam-361420": {
+      "appId": 361420,
+      "nome": "ASTRONEER",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "lancamento": "5/fev./2019",
+      "descricaoSteam": "Interaja de modo inédito e tátil com mundos novos e estranhos, moldando o próprio ambiente como se fosse argila nas suas mãos. Construa sua base, aprenda a gerenciar recursos, automatize suas linhas de produção e muito mais, tudo isso enquanto desvenda os mistérios do universo, sozinho ou com amigos",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "origem": [
+        "mais-vendidos",
+        "promocao"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 8.89,
+          "precoOriginal": 88.99,
+          "desconto": 90,
+          "url": "https://store.steampowered.com/app/361420/",
+          "fonte": "steam"
+        },
+        {
+          "loja": "xbox",
+          "lojaNome": "Microsoft Store",
+          "preco": 87.45,
+          "precoOriginal": 87.45,
+          "desconto": 0,
+          "url": "https://itad.link/018d9386-2a8e-724b-b6ae-e240653dd304/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "nuuvem",
+          "lojaNome": "Nuuvem",
+          "preco": 88.99,
+          "precoOriginal": 88.99,
+          "desconto": 0,
+          "url": "https://itad.link/01919a38-1fc0-7045-b41f-b80f3200165e/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "gamesplanet",
+          "lojaNome": "GamesPlanet US",
+          "preco": 155.75,
+          "precoOriginal": 173.06,
+          "desconto": 10,
+          "url": "https://itad.link/01934ac5-2fa5-73cb-9f11-c9579a3babd2/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "fanatical",
+          "lojaNome": "Fanatical",
+          "preco": 165.27,
+          "precoOriginal": 173.06,
+          "desconto": 5,
+          "url": "https://itad.link/01944fff-3b56-7359-b661-1c32f2b17582/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "humble",
+          "lojaNome": "Humble Store",
+          "preco": 173.06,
+          "precoOriginal": 173.06,
+          "desconto": 0,
+          "url": "https://itad.link/018d9386-2a8e-724b-b6ae-e24063d40ce7/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "018d937e-f969-72ed-a245-152daff6edb7"
     },
     "steam-996580": {
       "appId": 996580,
@@ -1468,7 +1468,7 @@
         "mais-vendidos",
         "promocao"
       ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
+      "vistoEm": "2026-12-15T06:03:16.253Z",
       "ofertas": [
         {
           "loja": "steam",
@@ -1488,13 +1488,901 @@
           "fonte": "isthereanydeal"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-30c4-70fe-acb8-53e6f1cce07a"
+    },
+    "steam-1149460": {
+      "appId": 1149460,
+      "nome": "ICARUS",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "lancamento": "3/dez./2021",
+      "descricaoSteam": "ICARUS é um jogo de sobrevivência PvE baseado em sessão para até sete outros jogadores cooperativos. Admirar um habitat alienígena selvagem após uma tentativa de terraformação deu errado. Sobreviva e extraia exóticos do planeta, depois volte à órbita e construa equipamentos mais avançados.",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Simulação"
+      ],
+      "origem": [
+        "mais-vendidos",
+        "promocao"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 10.99,
+          "precoOriginal": 109.99,
+          "desconto": 90,
+          "url": "https://store.steampowered.com/app/1149460/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "018d937f-2d18-73af-9685-ec3b80fc1b4c"
+    },
+    "steam-2668510": {
+      "appId": 2668510,
+      "nome": "Red Dead Redemption",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_brazilian.jpg?t=1781132266",
+      "lancamento": "29/out./2024",
+      "descricaoSteam": "Conheça a história do ex-fora da lei John Marston e sua jornada para encontrar os últimos membros restantes da notória gangue Van der Linde na estreia para PC do aclamado predecessor de Red Dead Redemption 2.",
+      "generos": [
+        "Ação"
+      ],
+      "origem": [
+        "mais-vendidos",
+        "promocao"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 99.8,
+          "precoOriginal": 249.5,
+          "desconto": 60,
+          "url": "https://store.steampowered.com/app/2668510/",
+          "fonte": "steam"
+        },
+        {
+          "loja": "xbox",
+          "lojaNome": "Microsoft Store",
+          "preco": 248.95,
+          "precoOriginal": 248.95,
+          "desconto": 0,
+          "url": "https://itad.link/019af4e0-b22c-717c-8906-5f0f8bc4b52e/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "gmg",
+          "lojaNome": "GreenManGaming",
+          "preco": 249.5,
+          "precoOriginal": 249.5,
+          "desconto": 0,
+          "url": "https://itad.link/01927825-13c3-7087-b036-04b7e9c79002/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "018d937e-ff79-7006-af68-00a54e69236d"
+    },
+    "steam-5625480": {
+      "appId": 5625480,
+      "nome": "Pitwall Racing Manager",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625480/ca9d0471172886cb57f25113387729f53801cda0/header.jpg?t=1797310050",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Comande uma equipe de corrida, dos boxes à sala da diretoria, em qualquer temporada de 1989 a 2026 ou em um mundo próprio. Um simulador de gestão de automobilismo profundo: contrate as pessoas certas, desenvolva o carro, conquiste patrocinadores e suba das categorias de base até a principal.",
+      "generos": [
+        "Indie",
+        "Corrida",
+        "Simulação",
+        "Esportes",
+        "Estratégia"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 48.49,
+          "precoOriginal": 48.49,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/5625480/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a22e6b-7423-729d-9d69-d6b3925729bb"
+    },
+    "steam-5287690": {
+      "appId": 5287690,
+      "nome": "PUYON",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287690/1d56e7cd92ea87f38e4106fdc9a072fb29a6deb6/header.jpg?t=1797307188",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Uma nova experiência de ação com o mouse! PUYON é um jogo de ação 2D com visão de cima, dividido em fases. Use o mouse para chegar ao final de cada percurso sem encostar em paredes ou objetos.",
+      "generos": [
+        "Ação",
+        "Casual",
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 7.49,
+          "precoOriginal": 7.49,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/5287690/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a0f4b5-83d8-70ef-8d97-7dc204a36539"
+    },
+    "steam-4255030": {
+      "appId": 4255030,
+      "nome": "纤维",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255030/475561d153b47c58aa9be97c9a3cff20170eac90/header.jpg?t=1797307070",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Connections are like fiber threads—tugged and tangled. Some tighten; others fray. Grades, the future, and family expectations steal her breath. Between closeness and distance, hope and avoidance, she tries to understand—and be understood.",
+      "generos": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulação"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 24.49,
+          "precoOriginal": 24.49,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/4255030/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019bab88-f668-72f3-8376-aecc1d86a729"
+    },
+    "steam-5593450": {
+      "appId": 5593450,
+      "nome": "DAN DAN THE TIER LIST TOGETHER!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593450/ebd22173e3b147cc13d9251b97a76920509b69f9/header.jpg?t=1797309554",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Um jogo de festa cooperativo sobre tier lists. Só uma pessoa compra; os outros entram de graça pelo navegador do celular ou do PC (até 111). Com amigos, com quem assiste à sua transmissão ou na tier list de outra pessoa. Veja a sua crescer cada vez mais.",
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 16.19,
+          "precoOriginal": 17.99,
+          "desconto": 10,
+          "url": "https://store.steampowered.com/app/5593450/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a1de0f-89d1-7344-a70f-3fd744840b41"
+    },
+    "steam-2951440": {
+      "appId": 2951440,
+      "nome": "Retro Rail: Japan!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951440/f0011618e81989014a9c30ca52c67c16adaff627/header.jpg?t=1797304550",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Conduza trens nostálgicos ao estilo japonês por linhas urbanas movimentadas e rotas icônicas. Siga horários, sinais e as regras das estações para virar um maquinista de primeira. Escolha viagens tranquilas ou desafios profissionais rigorosos neste simulador retrô com cara de console dos anos 90.",
+      "generos": [
+        "Casual",
+        "Indie",
+        "Simulação"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 19.59,
+          "precoOriginal": 24.49,
+          "desconto": 20,
+          "url": "https://store.steampowered.com/app/2951440/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019f3da1-5ebc-73bc-94eb-745d14e4dc7d"
+    },
+    "steam-5605970": {
+      "appId": 5605970,
+      "nome": "Hit Or Miss",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605970/3edc9a8c30d19403001fb26b1fa27a593d460e1f/header.jpg?t=1797303844",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Hit or Miss is an adults-only, two-player ballbusting-themed card game for couples sharing one screen. Draw illustrated challenges, score each round, and choose from four game lengths, with footwear cards, timers, and the freedom to skip or stop at any time.",
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 36.99,
+          "precoOriginal": 36.99,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/5605970/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a2193b-1bad-7174-9d54-ceede551cf45"
+    },
+    "steam-3885770": {
+      "appId": 3885770,
+      "nome": "Darkphobia",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3885770/ece9fdc76911cc8c0ed80498aa1a2a0af341db7b/header.jpg?t=1797300976",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Apague a última luz e volte à cama antes que a escuridão engula você. Assuma o papel de três crianças, cada uma com suas preocupações, e use a pouca luz para planejar sua fuga num desafio assustador antes de dormir. Não fique no escuro por muito tempo. “Aquilo” está lá.",
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Estratégia"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 31.44,
+          "precoOriginal": 36.99,
+          "desconto": 15,
+          "url": "https://store.steampowered.com/app/3885770/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019d7811-d95f-7117-b20b-faae1c72b159"
+    },
+    "steam-4150110": {
+      "appId": 4150110,
+      "nome": "Guardian Demon",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150110/bf3b48188b40d142af2871d11a3b6597f78cb6cb/header.jpg?t=1797300082",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Protect the helpless peasant Myson from an army of angry orcs for as long as possible in this action arcade game. Defeat hordes of orcs with simple and easy to learn intuitive controls, earn gold to customize Myson's appearance and compete with others to see who can survive the longest!",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Casual",
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 10.85,
+          "precoOriginal": 10.85,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/4150110/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019a56e7-374f-71d1-af1a-7094f59a1a9f"
+    },
+    "steam-5606700": {
+      "appId": 5606700,
+      "nome": "The Sky Demon: Christmas Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606700/a3faf4832a5345d168fd955078de54671c8a699d/header.jpg?t=1797299085",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Aliens have invaded and Santa needs his best fighter pilot to guide his sleigh to save Christmas. Rudolph doesn't just have the brightest nose, he's got the biggest guns too. Let's blow some aliens up...you know, for Christmas not just for fun.",
+      "generos": [
+        "Ação"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 8.79,
+          "precoOriginal": 10.99,
+          "desconto": 20,
+          "url": "https://store.steampowered.com/app/5606700/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a1fa02-6d45-7330-a81b-b03f60d2c8a1"
+    },
+    "steam-5093720": {
+      "appId": 5093720,
+      "nome": "BATTLE HAREM",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093720/1f1541549920344988b353a47a38919c49d98ba6/header.jpg?t=1797309175",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Collect 78 Valkyrie heroes, build your deck and match gems to battle. Fight through the Harem Quest campaign or challenge real players in live 1-on-1 Arena duels in this fantasy puzzle card battler.",
+      "generos": [
+        "Casual"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 27.19,
+          "precoOriginal": 33.99,
+          "desconto": 20,
+          "url": "https://store.steampowered.com/app/5093720/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a1a457-02c8-7184-838a-82f9121d07e7"
+    },
+    "steam-5534600": {
+      "appId": 5534600,
+      "nome": "Faunaville",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534600/bfba5be21d0878f4d05e31e490e067d274c6064c/header.jpg?t=1797297710",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Care for animals, build lasting bonds, and learn new abilities from your companions in Faunaville, a cozy farming RPG. Grow crops, cook meals, fish, help the townsfolk, and explore alongside an animal buddy in turn-based battles. All at your own pace. No stamina bar, no day clock, do what you want.",
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulação"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 63.99,
+          "precoOriginal": 63.99,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/5534600/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a1a3bf-e79c-7262-984e-66cfdec9c164"
+    },
+    "steam-3561090": {
+      "appId": 3561090,
+      "nome": "與色情漫畫家的同居生活",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3561090/eded510b91be4493a727d98074aa6ed73ff3dae9/header.jpg?t=1797306655",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "When the manga artist struggles with inspiration, as her assistant, you’ll use &quot;special methods&quot; to ignite her creative passion! From daily care to intimate nighttime moments, your bond deepens, unlocking embarrassing scenes and sweet CGs. Experience a thrilling and heart-pounding cohabitation!",
+      "generos": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Estratégia",
+        "Gratuitos para Jogar"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 33.29,
+          "precoOriginal": 36.99,
+          "desconto": 10,
+          "url": "https://store.steampowered.com/app/3561090/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019685aa-d15c-72fb-b04d-425b8502bf3a"
+    },
+    "steam-4256930": {
+      "appId": 4256930,
+      "nome": "Galactic Rogue: Invaders",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4256930/726cf55b4e30b103876e9a4e2726561fc8ca2957/header.jpg?t=1797296106",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Shoot your own cover to unleash homing shots, turn it into a turret, or hide beneath it to build a drone fleet. Pick one upgrade per floor for ten floors in this arcade roguelike shooter. Then your build locks. How far can you climb on the Steam leaderboard?",
+      "generos": [
+        "Ação",
+        "Casual",
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 16.99,
+          "precoOriginal": 16.99,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/4256930/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019c91aa-ece7-709a-aaff-e630a87d6e85"
+    },
+    "steam-5394490": {
+      "appId": 5394490,
+      "nome": "Neptune",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394490/abbd1bc407386d9742ff74dd2c6630d511d9c773/header.jpg?t=1797294570",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Neptune is a short, chapter-based, dropper and precision platformer game. Soar and explore through abandoned architecture, receive gruesome mutations, enjoy the atmosphere and banging OST, and figure out the truth of what happened on Neptune all those years ago...",
+      "generos": [
+        "Ação",
+        "Aventura"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 10.99,
+          "precoOriginal": 10.99,
+          "desconto": 0,
+          "url": "https://store.steampowered.com/app/5394490/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a153df-90da-70aa-9eb9-9b35801cddcd"
+    },
+    "steam-4864570": {
+      "appId": 4864570,
+      "nome": "Dakota Keys and the Secret of the Ancients",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4864570/a5929fd4bd90eecc57d622ec3a5cdff9cba68220/header.jpg?t=1797293492",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "A classic point-and-click adventure inspired by the golden age of 1990s adventure games. Explore ancient Egypt, solve challenging puzzles, uncover forgotten secrets, and follow Dakota Keys on a journey into one of history's greatest mysteries.",
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 54.89,
+          "precoOriginal": 60.99,
+          "desconto": 10,
+          "url": "https://store.steampowered.com/app/4864570/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019f2b48-c938-7049-b1d5-ed3fc40f623f"
+    },
+    "steam-2585860": {
+      "appId": 2585860,
+      "nome": "Ruins To Fortress",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585860/46ec59b65e1c26842518c7200e7f53a3f75c7b35/header.jpg?t=1797293429",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Pouse numa ilha pós-apocalíptica. Colete, crie, transforme um barraco em fortaleza, defenda-a de jogadores e bots que invadem como você e enfrente os chefes dos bunkers. Ideal para fins de semana em co-op com amigos – ou solo, PvE, PvP ou Deathmatch.",
+      "generos": [
+        "Ação",
+        "Indie",
+        "Multijogador Massivo"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 22.04,
+          "precoOriginal": 24.49,
+          "desconto": 10,
+          "url": "https://store.steampowered.com/app/2585860/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "018d937f-788d-704c-b0bb-899bc064189a"
+    },
+    "steam-4893850": {
+      "appId": 4893850,
+      "nome": "The Serena Villa Files",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/786c3f442974f0a0b1cfd33bbc651f4f2c6128ee/header_alt_assets_0.jpg?t=1797293275",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Você é o único homem em uma residência só para mulheres! Ao lado de Wang Han, WinterD, Kim Woo-hyeon, Lee Yeon-woo e Hye-ji, câmeras de segurança, incidentes suspeitos e um stalker misterioso esperam por você. Será que vai pegá-lo e conquistar os corações delas?",
+      "generos": [
+        "Aventura",
+        "RPG",
+        "Simulação"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 61.19,
+          "precoOriginal": 67.99,
+          "desconto": 10,
+          "url": "https://store.steampowered.com/app/4893850/",
+          "fonte": "steam"
+        },
+        {
+          "loja": "gmg",
+          "lojaNome": "GreenManGaming",
+          "preco": 61.19,
+          "precoOriginal": 67.99,
+          "desconto": 10,
+          "url": "https://itad.link/01a275bb-e5c6-7337-9911-17104998bfa2/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "019fab39-df7e-712f-ba1c-1430385c3d6c"
+    },
+    "steam-5213070": {
+      "appId": 5213070,
+      "nome": "Exord: Cosmic Talis",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213070/776139f4ed47665192f053379b42c503eff71d31/header.jpg?t=1797292550",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Build a nation hex by hex. Command giant vehicles, soldiers, tanks, aircraft and missiles across a living map that turns from day to night. Find Cosmic Talismans to summon a colossal mystic and crush rival nations in 30 missions or a 20-minute six-nation battle.",
+      "generos": [
+        "Ação",
+        "Estratégia"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 21.4,
+          "precoOriginal": 26.75,
+          "desconto": 20,
+          "url": "https://store.steampowered.com/app/5213070/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a08be3-56d9-738d-8f01-53647322bd4d"
+    },
+    "steam-5540060": {
+      "appId": 5540060,
+      "nome": "Breakdance Simulator",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540060/e848a1c110620251394244df197addb5ad19ce98/header.jpg?t=1797292546",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Breakdance Simulator is a wild party game that brings breakdancing to your living room. Every move is danced with real physics, so a perfect headspin and a spectacular faceplant are never far apart. Think you can build the ultimate routine?",
+      "generos": [
+        "Casual",
+        "Indie",
+        "Simulação"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 23.24,
+          "precoOriginal": 30.99,
+          "desconto": 25,
+          "url": "https://store.steampowered.com/app/5540060/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a1c125-9274-7265-9a1e-43584a936388"
+    },
+    "steam-5202530": {
+      "appId": 5202530,
+      "nome": "Survive the Squallies",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202530/b1456a860dad012c1bfda0d758514d90af0ee270/header_brazilian.jpg?t=1797290072",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Survive The Squallies é um jogo de terror retrô inspirado no folclore local de Golden Gate Estates, Flórida. Viva as histórias dos moradores, desvende os mistérios do local, enfrente chefes secretos e jogue online no Salão Arcade com Arena 3D PvP e mais de 20 minigames.",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 14.69,
+          "precoOriginal": 24.49,
+          "desconto": 40,
+          "url": "https://store.steampowered.com/app/5202530/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a0f0d8-9599-7054-8c5f-a316e9332ad6"
+    },
+    "steam-5608190": {
+      "appId": 5608190,
+      "nome": "Jingle Boom",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608190/183d2fe4cc2e27360b80b57f846f6bea70570c2d/header.jpg?t=1797288817",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Jingle Boom é um jogo incremental ativo e aconchegante. Estoure caixas de Natal, encaixe armas em uma mochila de 6×4 e espalhe o caos na mesa. Use Ascender para obter melhorias permanentes.",
+      "generos": [
+        "Casual",
+        "Indie",
+        "Estratégia"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 13.49,
+          "precoOriginal": 17.99,
+          "desconto": 25,
+          "url": "https://store.steampowered.com/app/5608190/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a22900-7fae-72ad-8480-368c4dcd32d2"
+    },
+    "steam-5423000": {
+      "appId": 5423000,
+      "nome": "Ogrewhelmed",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423000/7f6465986b78d784b8244bf2dd6d53c01f7743f2/header.jpg?t=1797285704",
+      "lancamento": "14/dez./2026",
+      "descricaoSteam": "Get overwhelmed in this arcade-style arena bullet hell! Enter the arena with nothing but a shield and the loot you find along the way. Dodge, block, and face tank the barrage of projectiles. Will you overcome the ogre onslaught? Or will you become cannon-fodder?",
+      "generos": [
+        "Indie"
+      ],
+      "origem": [
+        "lancamento"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 10.79,
+          "precoOriginal": 17.99,
+          "desconto": 40,
+          "url": "https://store.steampowered.com/app/5423000/",
+          "fonte": "steam"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "01a14aea-426d-7158-8136-22985750ba8a"
+    },
+    "steam-1623730": {
+      "appId": 1623730,
+      "nome": "Palworld",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "lancamento": "9/jul./2026",
+      "descricaoSteam": "Este é um jogo completamente inovador de fabricação e sobrevivência em mundo aberto com suporte para vários jogadores. Nele você reúne criaturas fantásticas conhecidas como &quot;Pals&quot; em um vasto mundo e as usa em batalhas ou para trabalhos em construção, fazendas ou fábricas.",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Indie",
+        "RPG"
+      ],
+      "origem": [
+        "promocao"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "nuuvem",
+          "lojaNome": "Nuuvem",
+          "preco": 61.9,
+          "precoOriginal": 88.99,
+          "desconto": 30,
+          "url": "https://itad.link/019f13e6-1d6f-7203-846c-13e1feed95bf/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "steam",
+          "preco": 62.29,
+          "precoOriginal": 88.99,
+          "desconto": 30,
+          "url": "https://store.steampowered.com/app/1623730/",
+          "fonte": "steam"
+        },
+        {
+          "loja": "epic",
+          "lojaNome": "Epic Game Store",
+          "preco": 62.29,
+          "precoOriginal": 88.99,
+          "desconto": 30,
+          "url": "https://itad.link/01a262f1-4793-731a-962c-82be6b9b6ab9/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "xbox",
+          "lojaNome": "Microsoft Store",
+          "preco": 78.71,
+          "precoOriginal": 112.45,
+          "desconto": 30,
+          "url": "https://itad.link/018d9386-a920-701a-9f08-4110e053fae0/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "fanatical",
+          "lojaNome": "Fanatical",
+          "preco": 173.06,
+          "precoOriginal": 173.06,
+          "desconto": 0,
+          "url": "https://itad.link/019f47d5-d369-7384-91bc-19ef8529b854/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "humble",
+          "lojaNome": "Humble Store",
+          "preco": 173.06,
+          "precoOriginal": 173.06,
+          "desconto": 0,
+          "url": "https://itad.link/019f5bc3-bf16-734a-8308-5340ba2a5f97/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "planetplay",
+          "lojaNome": "PlanetPlay",
+          "preco": 173.06,
+          "precoOriginal": 173.06,
+          "desconto": 0,
+          "url": "https://itad.link/019f4530-2c03-7038-bc70-1dae6c3526a9/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "018d937f-50c1-7086-807c-e020c98c72b2"
+    },
+    "steam-1888160": {
+      "appId": 1888160,
+      "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+      "lancamento": "24/ago./2023",
+      "descricaoSteam": "Um novo jogo de ação baseado no conceito da série ARMORED CORE e aprimorado pelo conhecimento adquirido com o recente desenvolvimento de jogos de ação da FromSoftware.",
+      "generos": [
+        "Ação"
+      ],
+      "origem": [
+        "promocao"
+      ],
+      "vistoEm": "2026-12-15T06:03:16.253Z",
+      "ofertas": [
+        {
+          "loja": "steam",
+          "preco": 128.95,
+          "precoOriginal": 257.9,
+          "desconto": 50,
+          "url": "https://store.steampowered.com/app/1888160/",
+          "fonte": "steam"
+        },
+        {
+          "loja": "nuuvem",
+          "lojaNome": "Nuuvem",
+          "preco": 257.9,
+          "precoOriginal": 257.9,
+          "desconto": 0,
+          "url": "https://itad.link/018d9386-267b-71c7-aa47-47807b4da60e/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "fanatical",
+          "lojaNome": "Fanatical",
+          "preco": 301.17,
+          "precoOriginal": 346.18,
+          "desconto": 13,
+          "url": "https://itad.link/018d9386-267b-71c7-aa47-47807a804c41/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "gamesplanet",
+          "lojaNome": "GamesPlanet US",
+          "preco": 311.56,
+          "precoOriginal": 346.18,
+          "desconto": 10,
+          "url": "https://itad.link/018d9386-267b-71c7-aa47-47807532b6d6/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "wingamestore",
+          "lojaNome": "WinGameStore",
+          "preco": 325.99,
+          "precoOriginal": 346.18,
+          "desconto": 6,
+          "url": "https://itad.link/018d9386-267b-71c7-aa47-47807626a08e/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "playerland",
+          "lojaNome": "PlayerLand",
+          "preco": 334.64,
+          "precoOriginal": 346.18,
+          "desconto": 3,
+          "url": "https://itad.link/01a0fd9f-bcb5-713f-a8d9-898d4724acd0/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "gamersgate",
+          "lojaNome": "GamersGate",
+          "preco": 345.87,
+          "precoOriginal": 345.87,
+          "desconto": 0,
+          "url": "https://itad.link/018d9386-267b-71c7-aa47-47807d22c3c1/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "indiegala",
+          "lojaNome": "IndieGala Store",
+          "preco": 346.18,
+          "precoOriginal": 346.18,
+          "desconto": 0,
+          "url": "https://itad.link/018d9585-24ab-724f-9a6a-ebed53a1a764/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "planetplay",
+          "lojaNome": "PlanetPlay",
+          "preco": 346.18,
+          "precoOriginal": 346.18,
+          "desconto": 0,
+          "url": "https://itad.link/019852bb-439f-7203-a927-9187ed48dc1c/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        },
+        {
+          "loja": "humble",
+          "lojaNome": "Humble Store",
+          "preco": 346.18,
+          "precoOriginal": 346.18,
+          "desconto": 0,
+          "url": "https://itad.link/018d9386-267b-71c7-aa47-4780755e6fbd/?app=a2bv1b",
+          "fonte": "isthereanydeal"
+        }
+      ],
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
+      "itadId": "018d937f-6d02-7127-944b-b9ee54796c5b"
     },
     "steam-5607470": {
       "appId": 5607470,
       "nome": "My Summer, Your Silence",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607470/6d45f307e1139846665578fa5632cfa123a7f8d8/header.jpg?t=1797206841",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607470/6d45f307e1139846665578fa5632cfa123a7f8d8/header.jpg?t=1797215864",
       "lancamento": "13/dez./2026",
       "descricaoSteam": "Linus thought a new city could leave the past behind. But summer lingers: a heartbeat sounds in the woods, an old school lies beneath the water, and a girl says she has been waiting for him. A story-driven visual novel of school days, surreal repetition, and buried memories.",
       "generos": [
@@ -1514,7 +2402,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a1f641-29fd-70ee-b729-fdb368dfdb1e"
     },
     "steam-3633500": {
@@ -1542,7 +2430,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01966a4c-9d71-70a6-9593-6ec9a786fb14"
     },
     "steam-5339480": {
@@ -1569,7 +2457,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a0fa65-2639-7280-81a7-df4f89f80741"
     },
     "steam-3447230": {
@@ -1595,7 +2483,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "0197f0f2-0178-7320-8a1b-a425534d141a"
     },
     "steam-3900700": {
@@ -1623,7 +2511,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019cbf7a-d4a5-7375-85b9-a2235cf7237f"
     },
     "steam-4907220": {
@@ -1651,7 +2539,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a0447c-ad11-7081-b2f3-ca028831fc49"
     },
     "steam-4821930": {
@@ -1679,7 +2567,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019eae3d-628d-70cd-8d62-b69c18f0096a"
     },
     "steam-5630320": {
@@ -1707,7 +2595,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a22ac5-cae7-700c-88cf-bdced14eafe3"
     },
     "steam-5544070": {
@@ -1734,7 +2622,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a1c659-bc35-703d-be17-48f379839f6e"
     },
     "steam-4924040": {
@@ -1760,7 +2648,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019f93ff-8882-723f-8fb7-49df09bd4537"
     },
     "steam-4059810": {
@@ -1786,7 +2674,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019c59c5-4b55-71e6-a47e-79ec92e837a5"
     },
     "steam-4377090": {
@@ -1812,13 +2700,13 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "019edc96-b544-7326-9d95-65d14daebeac"
     },
     "steam-1925530": {
       "appId": 1925530,
       "nome": "Medusa Frontier",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925530/8e2be79a25e873e828f6dadeb0314887c87e0cfc/header.jpg?t=1797198877",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925530/8e2be79a25e873e828f6dadeb0314887c87e0cfc/header.jpg?t=1797220941",
       "lancamento": "13/dez./2026",
       "descricaoSteam": "Welcome to Medusa Frontier. Harvest resources, manage suit power and stay hydrated while exploring a vast open world terrain. Medusa Frontier is made using a custom game engine designed to deliver small downloads, fast shader compiles and stylish rendering quality on budget friendly GPUs.",
       "generos": [
@@ -1835,14 +2723,14 @@
       "ofertas": [
         {
           "loja": "steam",
-          "preco": 3.97,
+          "preco": 7.95,
           "precoOriginal": 7.95,
-          "desconto": 50,
+          "desconto": 0,
           "url": "https://store.steampowered.com/app/1925530/",
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "018d937f-5f0a-7246-ba00-b07e96a6d138"
     },
     "steam-3079720": {
@@ -1870,7 +2758,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "0191809e-df72-729a-ac05-1b1191b7b10b"
     },
     "steam-5193510": {
@@ -1898,7 +2786,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a1fd2c-9f17-7004-b4dc-f64b0dc92215"
     },
     "steam-5384430": {
@@ -1926,7 +2814,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a11a19-4a72-7391-9f8e-f026e9bbec8e"
     },
     "steam-5617830": {
@@ -1953,7 +2841,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a226cd-8ba7-7174-bb60-b3be1b29b951"
     },
     "steam-5540650": {
@@ -1980,7 +2868,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a1c3e1-e5c5-738a-9e1c-5603f987498b"
     },
     "steam-5521210": {
@@ -2008,13 +2896,13 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a1a66e-99c8-73ae-8ec2-2f5075183af2"
     },
     "steam-5343420": {
       "appId": 5343420,
       "nome": "Iron & Arrow",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343420/fc77c01f213de10ce7ca197ad89cd0e4dc13f8b9/header.jpg?t=1797140864",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343420/fc77c01f213de10ce7ca197ad89cd0e4dc13f8b9/header.jpg?t=1797259417",
       "lancamento": "12/dez./2026",
       "descricaoSteam": "Sobreviva aos mortos-vivos em um roguelite de ação de fantasia sombria. Alterne entre armas corpo a corpo e à distância, esquive pela horda e escolha melhorias em doze atos de sobrevivência, escolta, cerco e última resistência.",
       "generos": [
@@ -2036,7 +2924,7 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a11846-575e-719c-8e40-0f01ed36ab05"
     },
     "steam-5614790": {
@@ -2064,825 +2952,8 @@
           "fonte": "steam"
         }
       ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
+      "atualizadoEm": "2026-12-15T06:03:16.253Z",
       "itadId": "01a21bce-2d9e-7385-9727-4a25b638841a"
-    },
-    "steam-5073740": {
-      "appId": 5073740,
-      "nome": "Furry Fable - Hentai Jigsaw",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073740/cd628cb0ac34339c9b42ff3b881914f99058ee7a/header.jpg?t=1797135772",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Entre em um mundo de fábulas proibidas, onde garotas furry sensuais, ousadas e cheias de desejo te esperam. Furry Fable – Hentai Jigsaw é um jogo adulto de quebra-cabeça que vai te deixar excitado enquanto você monta imagens cada vez mais safadas e explícitas.",
-      "generos": [
-        "Casual"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 6.36,
-          "precoOriginal": 7.95,
-          "desconto": 20,
-          "url": "https://store.steampowered.com/app/5073740/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a016ff-4e9b-73bd-bdd2-c9e7e641aeeb"
-    },
-    "steam-5557100": {
-      "appId": 5557100,
-      "nome": "フィルネティアの魔法雑貨店",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557100/8caee21ad36fce3a95a916162077668bff3786c2/header.jpg?t=1797125173",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Run your own magic shop as a young witch in this fantasy shop-management sim and action RPG. Defeat monsters in forests and mines, craft potions and accessories, then read the market and set your prices. Help the villagers and choose the crown or the Thieves' Guild to decide your ending.",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Indie",
-        "RPG"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 16.49,
-          "precoOriginal": 27.49,
-          "desconto": 40,
-          "url": "https://store.steampowered.com/app/5557100/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a1c32f-869b-71b6-9c7d-63615a9773dd"
-    },
-    "steam-5341170": {
-      "appId": 5341170,
-      "nome": "Tricolore: Learn French",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341170/8a08925ffd69f0793cc5d717e997d78f234d77e7/header.jpg?t=1797118472",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Aprenda francês em todos os níveis em uma aventura ilustrada e aconchegante. Explore 8.000 verbos, 2.000 exercícios de gramática e conversas do dia a dia. Descubra clássicos franceses, história e simulados. Pratique escuta, fala, leitura e escrita no seu ritmo. Totalmente offline.",
-      "generos": [
-        "Casual",
-        "Indie"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 77.59,
-          "precoOriginal": 96.99,
-          "desconto": 20,
-          "url": "https://store.steampowered.com/app/5341170/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a13e18-1c5a-7186-883a-e03c0a738d0f"
-    },
-    "steam-108600": {
-      "appId": 108600,
-      "nome": "Project Zomboid",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "lancamento": "8/nov./2013",
-      "descricaoSteam": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite..",
-      "generos": [
-        "Indie",
-        "RPG",
-        "Simulação",
-        "Acesso Antecipado"
-      ],
-      "origem": [
-        "promocao"
-      ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 50.39,
-          "precoOriginal": 83.99,
-          "desconto": 40,
-          "url": "https://store.steampowered.com/app/108600/",
-          "fonte": "steam"
-        },
-        {
-          "loja": "gog",
-          "lojaNome": "GOG",
-          "preco": 83.99,
-          "precoOriginal": 83.99,
-          "desconto": 0,
-          "url": "https://itad.link/018d9386-b269-705a-8ff9-cb6284105ccd/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
-          "loja": "humble",
-          "lojaNome": "Humble Store",
-          "preco": 143.58,
-          "precoOriginal": 143.58,
-          "desconto": 0,
-          "url": "https://itad.link/018d9386-b269-705a-8ff9-cb62843b8d39/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "018d937e-f4fb-70ee-b1c7-ff968a297b4c"
-    },
-    "steam-5275590": {
-      "appId": 5275590,
-      "nome": "Dirt Town",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "lancamento": "4/dez./2026",
-      "descricaoSteam": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
-      "generos": [
-        "Indie",
-        "Simulação",
-        "Acesso Antecipado"
-      ],
-      "origem": [
-        "promocao"
-      ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 63.99,
-          "precoOriginal": 79.99,
-          "desconto": 20,
-          "url": "https://store.steampowered.com/app/5275590/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a0c2b6-4e8e-7104-89e5-4d8224f5151c"
-    },
-    "steam-367520": {
-      "appId": 367520,
-      "nome": "Hollow Knight",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-      "lancamento": "24/fev./2017",
-      "descricaoSteam": "Forje seu caminho em Hollow Knight! Uma aventura de ação épica em um vasto reino arruinado de insetos e heróis. Explore cavernas serpenteantes, lute contra criaturas malignas e alie-se a insetos bizarros num estilo clássico 2D desenhado à mão.",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Indie"
-      ],
-      "origem": [
-        "promocao"
-      ],
-      "vistoEm": "2026-12-14T00:28:03.453Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 23.49,
-          "precoOriginal": 46.99,
-          "desconto": 50,
-          "url": "https://store.steampowered.com/app/367520/",
-          "fonte": "steam"
-        },
-        {
-          "loja": "gog",
-          "lojaNome": "GOG",
-          "preco": 23.49,
-          "precoOriginal": 46.99,
-          "desconto": 50,
-          "url": "https://itad.link/018d9386-75a1-73f0-9fff-3ed64f078477/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
-          "loja": "gmg",
-          "lojaNome": "GreenManGaming",
-          "preco": 23.5,
-          "precoOriginal": 46.99,
-          "desconto": 50,
-          "url": "https://itad.link/019a2fc9-9492-715a-bc60-6f701e81b332/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        },
-        {
-          "loja": "humble",
-          "lojaNome": "Humble Store",
-          "preco": 43.09,
-          "precoOriginal": 86.12,
-          "desconto": 50,
-          "url": "https://itad.link/018d9386-75a1-73f0-9fff-3ed650048d61/?app=a2bv1b",
-          "fonte": "isthereanydeal"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "018d937f-1ae9-734c-ba47-bd357cf07edd"
-    },
-    "steam-4340180": {
-      "appId": 4340180,
-      "nome": "Ash of the Covenant",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4340180/5441c595cea315a199ba9814dc4fe0319ea49f20/header.jpg?t=1797167116",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "A fast-paced action roguelike where every divine blessing has a price. Fight 15 depths of undead and demons, trade with five gods, and shape one of four endings. Solo or online co-op.",
-      "generos": [
-        "Ação",
-        "Indie",
-        "RPG"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 51.19,
-          "precoOriginal": 63.99,
-          "desconto": 20,
-          "url": "https://store.steampowered.com/app/4340180/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019bffb6-302e-73c3-a427-3bf0506a5a39"
-    },
-    "steam-4745710": {
-      "appId": 4745710,
-      "nome": "Pawns Revenge",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745710/e9ca710638715360e419623cba4370227e313329/header.jpg?t=1797106655",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "As regras do tabuleiro mudaram! Comece como um único peão, reúna habilidades roguelike e vingue-se da Rainha derrotando peças poderosas. Planeje bem seus movimentos: chegou a sua vez de dar o xeque-mate!",
-      "generos": [
-        "Casual",
-        "Indie",
-        "Estratégia"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 12.31,
-          "precoOriginal": 14.49,
-          "desconto": 15,
-          "url": "https://store.steampowered.com/app/4745710/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019eab8e-bb38-723b-b5dc-56a668f7dcac"
-    },
-    "steam-5426820": {
-      "appId": 5426820,
-      "nome": "SlimeMan",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426820/ace6c03dc827744eaf94db9328494752a652453e/header.jpg?t=1797106503",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Um jogo de ação top-down inspirado nos clássicos retrô! Controle uma slime travessa, elimine os cogumelos espalhados pela tela e use bolotas de gosma explosivas ou consuma energia para devorar seus inimigos. Escolha sua estratégia e limpe cada fase!",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Indie",
-        "Estratégia"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 10,
-          "precoOriginal": 10,
-          "desconto": 0,
-          "url": "https://store.steampowered.com/app/5426820/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a15a5d-510d-7026-97ba-a45981e1b002"
-    },
-    "steam-4590620": {
-      "appId": 4590620,
-      "nome": "Daetrix",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4590620/a8192f308536156ab8886c911fd00b496c90e352/header.jpg?t=1797105509",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Daetrix is an arcade style shmup with rhythm game elements. Shoot, dash, and shine enemies to the beat of the music, while flying off ramps and grinding on rails to avoid certain death!",
-      "generos": [
-        "Ação"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 7.95,
-          "precoOriginal": 7.95,
-          "desconto": 0,
-          "url": "https://store.steampowered.com/app/4590620/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019d8845-3301-7384-b76f-1bf9d3097600"
-    },
-    "steam-5636150": {
-      "appId": 5636150,
-      "nome": "Dart Career Manager",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636150/3360e11e6e70165c4c17453a7a2f5b1c8618449a/header.jpg?t=1797103610",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Rise from a pub amateur to darts world champion. Train your trebles and doubles, throw every dart yourself or simulate, earn your tour card at Q-School and battle the stars on the Pro Tour. Manage money, staff, sponsors and rivals in a deep darts career manager.",
-      "generos": [
-        "Simulação",
-        "Esportes"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 24.49,
-          "precoOriginal": 24.49,
-          "desconto": 0,
-          "url": "https://store.steampowered.com/app/5636150/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a20ff3-2131-70ec-8204-a7c9dc5197c0"
-    },
-    "steam-5587510": {
-      "appId": 5587510,
-      "nome": "Now Sweeping",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587510/6beacd2a578d1332994e88943c15eae80d681ef5/header.jpg?t=1797100719",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Now Sweeping é um jogo de limpeza em primeira pessoa num cinema. Recolha pipoca, limpe as poças e receba antes da próxima sessão. O que você deixar passar se acumula. Compre ferramentas melhores, devolva objetos perdidos por cartas que mudam as regras e deixe a sala 100% limpa para vencer.",
-      "generos": [
-        "Casual",
-        "Indie",
-        "Simulação"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 21.49,
-          "precoOriginal": 21.49,
-          "desconto": 0,
-          "url": "https://store.steampowered.com/app/5587510/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a1e6ce-06f2-71ad-b2e3-4f470aa3fff7"
-    },
-    "steam-5493110": {
-      "appId": 5493110,
-      "nome": "PewPew Live 2",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493110/6e9727db22a79c9600880d3773c26e6aef6000d1/header.jpg?t=1797100219",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Twin stick joystick shooter with more chaos and more rewards.",
-      "generos": [
-        "Ação",
-        "Indie"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 15.91,
-          "precoOriginal": 24.49,
-          "desconto": 35,
-          "url": "https://store.steampowered.com/app/5493110/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a213b4-c8b8-7358-8193-8c1d397e0091"
-    },
-    "steam-5046220": {
-      "appId": 5046220,
-      "nome": "Forgotten Possessions",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046220/90b8ace9b9c2fab3c37edb215afd18ea76b1bef6/header.jpg?t=1797100091",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Find and collect items that tell a dark story in an abandoned log cabin, but watch out for what lurks behind you. You sneak through dark rooms against a relentless, adaptive creature. Experience a dynamic world with randomized item locations and a reactive environment.",
-      "generos": [
-        "Aventura",
-        "Indie"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 26.34,
-          "precoOriginal": 30.99,
-          "desconto": 15,
-          "url": "https://store.steampowered.com/app/5046220/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019fddd0-3f2a-71cc-a95f-d44ae2197fc8"
-    },
-    "steam-4940850": {
-      "appId": 4940850,
-      "nome": "Kachow Kart Racing",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940850/1d8f872bc4556fa8db8406be3f3e44c00904e627/header.jpg?t=1797098398",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Corra com seus amigos, personalize seu kart e crie e expanda seu clã! Derrape, use turbos e habilidades para superar seus rivais em Kachow Kart Racing. Dispute corridas online ou em tela dividida local e lute pelo primeiro lugar nas corridas ranqueadas!",
-      "generos": [
-        "Casual",
-        "Indie",
-        "Corrida",
-        "Esportes"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 11.49,
-          "precoOriginal": 11.49,
-          "desconto": 0,
-          "url": "https://store.steampowered.com/app/4940850/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019f626e-42dd-7062-8953-c3fb4fb5c3c1"
-    },
-    "steam-5545430": {
-      "appId": 5545430,
-      "nome": "Borderfall",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545430/252f1099999441f996f3d3ba532c8a45d3b5dde6/header.jpg?t=1797097508",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Real time world strategy with no turns. Pick any country on a real map of the Earth, from ancient empires to the nuclear age. Build up its economy, command its armies, dictate the peace and launch hydrogen bombs. Play historical scenarios solo against bots or online against other players",
-      "generos": [
-        "Simulação",
-        "Estratégia"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 28.89,
-          "precoOriginal": 33.99,
-          "desconto": 15,
-          "url": "https://store.steampowered.com/app/5545430/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a1b212-de2b-7355-9664-db9de7f51ed2"
-    },
-    "steam-4294030": {
-      "appId": 4294030,
-      "nome": "Tavernia",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4294030/57c18631f484a5bc64d28c180a68c5f7e27e6889/header.jpg?t=1797092242",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "A strategy board game for 2–8 players. Answer trivia to claim empty tiles, then beat your opponents in minigame duels to take theirs. Play cards to challenge them to typing races, word puzzles, reaction tests, and more.",
-      "generos": [
-        "Casual",
-        "Estratégia"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 17.14,
-          "precoOriginal": 24.49,
-          "desconto": 30,
-          "url": "https://store.steampowered.com/app/4294030/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019ba406-5c11-7281-81d1-ba400ab1240a"
-    },
-    "steam-4602760": {
-      "appId": 4602760,
-      "nome": "Anomaly Planet",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4602760/a22085e08ba1d544923275790ba784d12311c6ca/header.jpg?t=1797091396",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "A Singleplayer Horror Game about navigating an Endless, Living Labyrinth buried in a Mysterious Planet, all whilst facing Dangerous Entities.",
-      "generos": [
-        "Aventura",
-        "Indie"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 17.83,
-          "precoOriginal": 21.49,
-          "desconto": 17,
-          "url": "https://store.steampowered.com/app/4602760/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019e7ba7-37a9-7250-95a6-e0bac43f5b01"
-    },
-    "steam-5054480": {
-      "appId": 5054480,
-      "nome": "The Last Lunch",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054480/c78f3a2d69ad8ee2dc28141f0141f9a41028a31b/header.jpg?t=1797090822",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Take the place of a missing cook at a post-Soviet school. Make and serve lunches as you investigate strange events in and around the school in this first-person cooking thriller.",
-      "generos": [
-        "Aventura",
-        "Simulação"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 28.89,
-          "precoOriginal": 33.99,
-          "desconto": 15,
-          "url": "https://store.steampowered.com/app/5054480/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a00996-0835-70d3-887e-7243bc68dc94"
-    },
-    "steam-5026520": {
-      "appId": 5026520,
-      "nome": "POLIS",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026520/5f906b7681d617519da39d3f0f326c33595b96b0/header.jpg?t=1797088082",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Become mayor of a small Greek town and govern for 17 years. Citizens write you letters for years, the opposition never sleeps, and every promise is remembered. A satirical political city sim where the town never forgets.",
-      "generos": [
-        "Indie",
-        "Simulação",
-        "Estratégia"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 48.44,
-          "precoOriginal": 56.99,
-          "desconto": 15,
-          "url": "https://store.steampowered.com/app/5026520/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019f4757-1c13-7112-a7e9-ac90b31159ed"
-    },
-    "steam-4526950": {
-      "appId": 4526950,
-      "nome": "MILFs World",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526950/3e61a00ba84f98b939f11d01250a362e637a41af/header.jpg?t=1797183219",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "MILFs World é o seu próprio estúdio pornô em VR. As MILFs fazem fila para o seu teste de elenco, da dona de casa entediada que encara a câmera pela primeira vez à empresária acostumada a dar ordens. Escolha sua estrela e filme do seu jeito.",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Simulação"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 63.99,
-          "precoOriginal": 79.99,
-          "desconto": 20,
-          "url": "https://store.steampowered.com/app/4526950/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a1ad75-859b-703d-a3b7-467530a4eb56"
-    },
-    "steam-5578850": {
-      "appId": 5578850,
-      "nome": "Rizz The Goth Girl 🖤🔞",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578850/219319aa69262b6e1f958ba3604d7c7be4542df7/header.jpg?t=1797087919",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Três garotas góticas invocam demônios na cripta da sua família. Mas logo vão conhecer alguém muito mais perigoso: o dono do lugar. :black_heart: Aqui, todo ritual termina do seu jeito, e elas vão implorar por mais.",
-      "generos": [
-        "Casual",
-        "Indie",
-        "Simulação"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 52.03,
-          "precoOriginal": 85.3,
-          "desconto": 39,
-          "url": "https://store.steampowered.com/app/5578850/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a1f557-a12d-70c4-9f49-b6c54f252e88"
-    },
-    "steam-5648870": {
-      "appId": 5648870,
-      "nome": "HOLE.",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648870/c8d26a2957aca40b60a7c1be5ca2e415238bfba6/header.jpg?t=1797081766",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "H⏺LE NEEDS BALL. YOU KNOW WHAT TO DO. INTRODUCING... MINIATURE GOLF. REIMAGINED.  A ball. A hole. A revolutionary new approach to putting one inside the other.",
-      "generos": [
-        "Ação",
-        "Casual",
-        "Indie",
-        "Simulação",
-        "Esportes"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 2.27,
-          "precoOriginal": 3.79,
-          "desconto": 40,
-          "url": "https://store.steampowered.com/app/5648870/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "018d937f-15cc-724a-9f05-0c0f4128c395"
-    },
-    "steam-5456880": {
-      "appId": 5456880,
-      "nome": "One Million Shots",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456880/54d09015ffa7ccda924a3b5cffadd073ec2d493f/header.jpg?t=1797082820",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Company policy bans traditional lawnmowers—so grab a soccer ball and blast overgrown spherical planets into standard pitches! Master 5 physics-based trick balls, draft wild-goal upgrades, deploy mowing bots, drive a nitro Soccer Pod, and play solo or online co-op!",
-      "generos": [
-        "Casual"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 12.59,
-          "precoOriginal": 17.99,
-          "desconto": 30,
-          "url": "https://store.steampowered.com/app/5456880/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a15740-c456-72c7-8d73-c907d75629f6"
-    },
-    "steam-5113360": {
-      "appId": 5113360,
-      "nome": "Bookish Buddies: Bookstore Simulator",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113360/b0e164aac5b6006433eb19d38f12d5bd7c0b5f50/header.jpg?t=1797203431",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Run a neighborhood bookshop and café solo or with up to three friends online. Stock shelves, ring up customers, brew drinks and deliver books by bike. Settle into Normal Simulation or take on the optional Night Shift.",
-      "generos": [
-        "Casual",
-        "Indie",
-        "Simulação"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 6.99,
-          "precoOriginal": 6.99,
-          "desconto": 0,
-          "url": "https://store.steampowered.com/app/5113360/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a01c0a-2f43-72d9-82e8-64bcfc0ad05c"
-    },
-    "steam-3928950": {
-      "appId": 3928950,
-      "nome": "Duckload",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3928950/982dac9e882ba7d82d3cc9ea99e12c30b0d2a552/header.jpg?t=1797114736",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "1,000,000 rubber ducks have been dumped deep in a mountain forest. Alone. Scared. Squeaky. Ship every last duck downstream for cash. Start with your bare hands and scale up with new tools and upgrades to increase your duck harvesting power!",
-      "generos": [
-        "Casual",
-        "Indie",
-        "Simulação"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 17.19,
-          "precoOriginal": 21.49,
-          "desconto": 20,
-          "url": "https://store.steampowered.com/app/3928950/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a1f0c8-50db-7024-ba26-9a3692c92a3f"
-    },
-    "steam-5258170": {
-      "appId": 5258170,
-      "nome": "Cinephile: Tidy Up The Movie Store",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258170/37e92103d75ec0104804674b44d00d8ad7d9b622/header.jpg?t=1797076538",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "A hilarious cozy first-person tidying game for movie lovers! Hand crafted movie posters parodying real movies. No Generative AI! Plus, a level editor to create your own packs and the same familiar game loop you’re familiar with in the genre.",
-      "generos": [
-        "Casual"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 18.26,
-          "precoOriginal": 21.49,
-          "desconto": 15,
-          "url": "https://store.steampowered.com/app/5258170/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "01a1fbac-2097-7269-8ec8-bef1bf762d05"
-    },
-    "steam-4157840": {
-      "appId": 4157840,
-      "nome": "Chuzzle 2",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4157840/d0586aec91caedb64ae8eab97a4c82d2e734fbcb/header.jpg?t=1797076468",
-      "lancamento": "12/dez./2026",
-      "descricaoSteam": "Slide and match colorful chuzzles, put three together, and watch them sneeze, shiver and explode with delight! But watch out for locks and other dangers as you take on dozens of Chuzzle challenges in your quest to funkify the universe!",
-      "generos": [
-        "Casual"
-      ],
-      "origem": [
-        "lancamento"
-      ],
-      "vistoEm": "2026-12-13T00:50:47.504Z",
-      "ofertas": [
-        {
-          "loja": "steam",
-          "preco": 31.51,
-          "precoOriginal": 48.49,
-          "desconto": 35,
-          "url": "https://store.steampowered.com/app/4157840/",
-          "fonte": "steam"
-        }
-      ],
-      "atualizadoEm": "2026-12-14T00:28:03.453Z",
-      "itadId": "019d2a7f-f0f0-7239-b524-92318ed12609"
     }
   },
   "promocoesSteam": [
@@ -2917,6 +2988,16 @@
       "url": "https://store.steampowered.com/app/3764200/"
     },
     {
+      "appId": 1149460,
+      "nome": "ICARUS",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "preco": 10.99,
+      "precoOriginal": 109.99,
+      "desconto": 90,
+      "terminaEm": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1149460/"
+    },
+    {
       "appId": 996580,
       "nome": "Spyro™ Reignited Trilogy",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
@@ -2925,26 +3006,6 @@
       "desconto": 90,
       "terminaEm": "2026-12-17T18:00:00.000Z",
       "url": "https://store.steampowered.com/app/996580/"
-    },
-    {
-      "appId": 108600,
-      "nome": "Project Zomboid",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "preco": 50.39,
-      "precoOriginal": 83.99,
-      "desconto": 40,
-      "terminaEm": "2026-12-14T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/108600/"
-    },
-    {
-      "appId": 1030300,
-      "nome": "Hollow Knight: Silksong",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-      "preco": 44.99,
-      "precoOriginal": 59.99,
-      "desconto": 25,
-      "terminaEm": "2026-12-14T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/1030300/"
     },
     {
       "appId": 2208920,
@@ -2957,24 +3018,34 @@
       "url": "https://store.steampowered.com/app/2208920/"
     },
     {
-      "appId": 5275590,
-      "nome": "Dirt Town",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "preco": 63.99,
-      "precoOriginal": 79.99,
-      "desconto": 20,
-      "terminaEm": "2026-12-18T18:00:35.000Z",
-      "url": "https://store.steampowered.com/app/5275590/"
+      "appId": 2668510,
+      "nome": "Red Dead Redemption",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_brazilian.jpg?t=1781132266",
+      "preco": 99.8,
+      "precoOriginal": 249.5,
+      "desconto": 60,
+      "terminaEm": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/2668510/"
     },
     {
-      "appId": 367520,
-      "nome": "Hollow Knight",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-      "preco": 23.49,
-      "precoOriginal": 46.99,
+      "appId": 1623730,
+      "nome": "Palworld",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "preco": 62.29,
+      "precoOriginal": 88.99,
+      "desconto": 30,
+      "terminaEm": "2026-12-17T17:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1623730/"
+    },
+    {
+      "appId": 1888160,
+      "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+      "preco": 128.95,
+      "precoOriginal": 257.9,
       "desconto": 50,
-      "terminaEm": "2026-12-14T18:00:00.000Z",
-      "url": "https://store.steampowered.com/app/367520/"
+      "terminaEm": "2026-12-17T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1888160/"
     }
   ],
   "erros": []
